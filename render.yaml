@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: parakh-credit-risk
+    runtime: python
+    plan: free
+    buildCommand: pip install --upgrade pip && pip install -r requirements.txt
+    startCommand: bash start.sh
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.11.11"
+      - key: PARAKH_API_URL
+        value: "http://127.0.0.1:8000"
